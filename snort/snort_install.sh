@@ -1,6 +1,5 @@
 #!/bin/bash
 
-# NetDefender Setup Script (Ubuntu 20.04 以上)
 # This script automates the installation and configuration of NetDefender with Snort
 #   20.04 - 24.04 : Snort 2.9 from the Ubuntu repository
 #   25.04+        : Ubuntu no longer ships Snort, so Snort 2.9 runs in an Ubuntu 24.04 container
